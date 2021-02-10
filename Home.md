@@ -1,0 +1,1 @@
+Welcome to the fitness wiki![wiki](https://alternativeto.net/category/social/blogging-platform/)
